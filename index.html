@@ -103,17 +103,39 @@
         font-weight: 400;
       }
 
-      .events {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 0.8rem;
+      .section--cta {
+        margin-top: clamp(1rem, 2.5vw, 1.6rem);
       }
 
-      .event-card {
-        border: 1px solid var(--line);
-        padding: 0.85rem 0.75rem;
+      .events {
+        display: flex;
+        justify-content: center;
+      }
+
+      .plate-btn {
+        display: inline-block;
+        background: transparent;
+        border: 4px solid #c41c1c;
+        padding: 1.1rem 2.2rem 1.1rem calc(2.2rem + 0.12em);
         text-align: center;
-        font-size: 0.9rem;
+        color: #222222;
+        font-weight: 400;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        font-size: clamp(1.1rem, 2.6vw, 1.4rem);
+        text-decoration: none;
+        transition:
+          background-color 0.15s ease,
+          color 0.15s ease;
+      }
+
+      .plate-btn:hover,
+      .plate-btn:focus-visible {
+        background: #c41c1c;
+        color: #ffffff;
+        font-weight: 900;
+        -webkit-text-stroke: 0.6px #ffffff;
+        text-stroke: 0.6px #ffffff;
       }
 
       .gallery {
@@ -250,12 +272,9 @@
           <p>Fahrten für Hochzeiten, Geburtstage usw.</p>
         </section>
 
-        <section class="section" aria-label="Anlässe">
-          <h2>Ideal für</h2>
+        <section class="section section--cta" aria-label="Anlässe">
           <div class="events">
-            <div class="event-card">Hochzeiten</div>
-            <div class="event-card">Geburtstage</div>
-            <div class="event-card">Fotoshootings</div>
+            <a class="plate-btn" href="contact.html">Jetzt anfragen</a>
           </div>
         </section>
 
